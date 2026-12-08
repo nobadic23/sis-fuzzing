@@ -1,0 +1,5 @@
+NAME:Ena
+ID:42
+EMAIL:ena@gmail.com
+ROLE:user
+

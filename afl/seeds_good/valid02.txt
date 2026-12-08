@@ -1,0 +1,4 @@
+NAME:Marko
+ID:1
+EMAIL:marko@example.com
+ROLE:admin

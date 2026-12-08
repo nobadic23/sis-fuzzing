@@ -1,0 +1,4 @@
+NAME:Petar Peric
+ID:9876
+EMAIL:petar.peric@example.com
+ROLE:guest
