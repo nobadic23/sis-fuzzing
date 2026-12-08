@@ -1,0 +1,14 @@
+# kompajlirani programi
+*.o
+parser/parser_cli_*
+
+# gcov
+*.gcda
+*.gcno
+*.gcov
+
+# izlaz AFL++
+afl/out*/
+
+# python
+__pycache__/

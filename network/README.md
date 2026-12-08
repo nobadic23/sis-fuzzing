@@ -1,0 +1,1 @@
+TCP poslužitelj koji prima poruke i predaje ih parseru te klijent koji mu šalje testne podatke.

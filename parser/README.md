@@ -1,0 +1,1 @@
+C kod parsera koji provjerava zapise te program i Makefile za njegovo pokretanje i kompajliranje.

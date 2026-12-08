@@ -1,0 +1,1 @@
+Python skripte koje genriraju testne ulaze po pravilima formata i njima testiraju parser.

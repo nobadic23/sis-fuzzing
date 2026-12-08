@@ -1,0 +1,1 @@
+Skripta za pokretanje AFL++ fuzzinga i početni testni ulazi iz kojih AFL++ stvara nove.

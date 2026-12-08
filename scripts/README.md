@@ -1,0 +1,1 @@
+Pomoćne skripte za instalaciju alata, mjerenje pokrivenosti koda i ponovno testiranje nakon ispravaka.

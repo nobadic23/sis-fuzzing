@@ -1,0 +1,1 @@
+Rezultati eksperimenta, tablica s mjerenjima i ulazi koji su srušili parser.
