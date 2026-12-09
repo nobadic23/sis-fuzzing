@@ -1,6 +1,7 @@
 # kompajlirani programi
 *.o
 parser/parser_cli_*
+parser/parser_cli
 
 # gcov
 *.gcda
