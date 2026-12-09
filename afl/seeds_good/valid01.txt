@@ -1,0 +1,4 @@
+NAME:Maja Horvat
+ID:42
+EMAIL:maja@foi.hr
+ROLE:user

@@ -1,0 +1,4 @@
+NAME:Ivona
+ID:43
+EMAIL:ivona@example.com
+ROLE:admin
