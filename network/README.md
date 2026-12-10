@@ -1,4 +1,4 @@
- TCP poslužitelj i klijent 
+# TCP poslužitelj i klijent 
  
 Parser iz `parser/` pokrenut kao mrežna usluga na jednom VM-u, a drugi VM
 mu šalje zapise preko TCP-a. Služi za usporedbu rušenja lokalno i preko mreže.
