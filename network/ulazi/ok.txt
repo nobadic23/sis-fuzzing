@@ -1,0 +1,4 @@
+NAME:Ana Horvat
+ID:42
+EMAIL:ana@foi.hr
+ROLE:user
