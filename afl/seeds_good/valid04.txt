@@ -1,0 +1,4 @@
+ROLE:user
+EMAIL:jana@example.com
+ID:100
+NAME:Jana

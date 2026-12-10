@@ -1,0 +1,4 @@
+NAME:Iva
+ID:9999
+EMAIL:iva@example.com
+ROLE:guest

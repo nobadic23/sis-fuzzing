@@ -1,0 +1,7 @@
+name="NAME:"
+id="ID:"
+email="EMAIL:"
+role="ROLE:"
+admin="admin"
+user="user"
+guest="guest"
