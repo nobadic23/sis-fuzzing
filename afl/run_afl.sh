@@ -4,7 +4,7 @@ set -euo pipefail
 SEEDS="${1:-afl/seeds_good}"
 DURATION="${2:-60}"
 OUTPUT="results/afl_$(date +%Y%m%d_%H%M%S)"
-TARGET="${3:-parser/parser_cli}"
+TARGET="${3:-parser/parser_cli_afl}"
 
 if [ ! -f parser/parser_buggy.c ]; then
 	echo "Parser nije spreman"
@@ -15,6 +15,9 @@ if [ ! -d "$SEEDS" ]; then
 	echo "Mapa sa seeds ne psotoji"
 	exit 1
 fi
+
+AFL_USE_ASAN=1 make -B -C parser afl
+
 
 mkdir -p "$OUTPUT"
 
