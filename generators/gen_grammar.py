@@ -41,9 +41,13 @@ def apply_wrong_type(fields: dict[str, str], rng: random.Random) -> list[tuple[s
 
 
 def apply_duplicate_field(fields: dict[str, str], rng: random.Random) -> list[tuple[str, str]]:
-    dup_key = rng.choice(["NAME", "ID", "EMAIL", "ROLE"])
+    available_keys = [k for k in ["NAME", "ID", "EMAIL", "ROLE"] if k in fields]
+    dup_key = rng.choice(available_keys) if available_keys else rng.choice(["NAME", "ID", "EMAIL", "ROLE"])
     items = list(fields.items())
-    extra_val = rng.choice(INVALID_TYPE_VALUES[dup_key] + [fields[dup_key]])
+    candidates = list(INVALID_TYPE_VALUES[dup_key])
+    if dup_key in fields:
+        candidates.append(fields[dup_key])
+    extra_val = rng.choice(candidates)
     insert_pos = rng.randint(0, len(items))
     items.insert(insert_pos, (dup_key, extra_val))
     return items
