@@ -13,3 +13,6 @@ afl/out*/
 
 # python
 __pycache__/
+
+# VS Code postavke
+.vscode/
