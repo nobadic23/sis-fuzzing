@@ -13,3 +13,10 @@ afl/out*/
 
 # python
 __pycache__/
+
+# VS Code postavke
+.vscode/
+
+# izlaz Python generatora
+generators/runs/
+generators/*.png
