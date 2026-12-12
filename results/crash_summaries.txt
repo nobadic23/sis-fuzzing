@@ -1,0 +1,83 @@
+=== results/afl_20261211_102633/default ===
+results/afl_20261211_102633/default/crashes/id:000000,sig:11,src:000001,time:309,execs:245,op:havoc,rep:2
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_102633/default/crashes/id:000001,sig:06,src:000001,time:416,execs:303,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_102633/default/crashes/id:000002,sig:06,src:000006,time:68150,execs:42874,op:havoc,rep:2
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_102633/default/crashes/id:000003,sig:06,src:000005,time:213747,execs:109673,op:havoc,rep:2
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+=== results/afl_20261211_110618/default ===
+results/afl_20261211_110618/default/crashes/id:000000,sig:11,src:000000,time:334,execs:86,op:havoc,rep:1
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_110618/default/crashes/id:000001,sig:11,src:000000,time:2859,execs:850,op:havoc,rep:2
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_110618/default/crashes/id:000002,sig:06,src:000000,time:3347,execs:957,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+=== results/afl_20261211_113901/default ===
+results/afl_20261211_113901/default/crashes/id:000000,sig:11,src:000001,time:368,execs:400,op:havoc,rep:1
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_113901/default/crashes/id:000001,sig:11,src:000001,time:736,execs:734,op:havoc,rep:5
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_113901/default/crashes/id:000002,sig:06,src:000001,time:4053,execs:4440,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_113901/default/crashes/id:000003,sig:06,src:000005,time:26025,execs:32036,op:havoc,rep:4
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_113901/default/crashes/id:000004,sig:06,src:000000,time:47742,execs:58526,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+=== results/afl_20261211_121901/default ===
+results/afl_20261211_121901/default/crashes/id:000000,sig:06,src:000003,time:5040,execs:3172,op:havoc,rep:2
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_121901/default/crashes/id:000001,sig:06,src:000004,time:20982,execs:16129,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_121901/default/crashes/id:000002,sig:11,src:000004,time:20989,execs:16133,op:havoc,rep:1
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_121901/default/crashes/id:000003,sig:11,src:000004+000012,time:21289,execs:16387,op:splice,rep:1
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_121901/default/crashes/id:000004,sig:06,src:000007,time:205578,execs:131183,op:havoc,rep:2
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+=== results/afl_20261211_125206/default ===
+results/afl_20261211_125206/default/crashes/id:000000,sig:06,src:000000,time:543,execs:322,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_125206/default/crashes/id:000001,sig:11,src:000000,time:570,execs:339,op:havoc,rep:1
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+=== results/afl_20261211_132433/default ===
+results/afl_20261211_132433/default/crashes/id:000000,sig:11,src:000003,time:3078,execs:1902,op:havoc,rep:6
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_132433/default/crashes/id:000001,sig:06,src:000003,time:7774,execs:4701,op:havoc,rep:5
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_132433/default/crashes/id:000002,sig:11,src:000008,time:25567,execs:15520,op:havoc,rep:3
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_132433/default/crashes/id:000003,sig:06,src:000008,time:38663,execs:23102,op:havoc,rep:2
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_132433/default/crashes/id:000004,sig:06,src:000005,time:47947,execs:28998,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+=== results/afl_20261211_140835/default ===
+results/afl_20261211_140835/default/crashes/id:000000,sig:11,src:000001,time:447,execs:319,op:havoc,rep:5
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_140835/default/crashes/id:000001,sig:06,src:000001,time:1558,execs:930,op:havoc,rep:3
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_140835/default/crashes/id:000002,sig:11,src:000001,time:4536,execs:2511,op:havoc,rep:2
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_140835/default/crashes/id:000003,sig:06,src:000000,time:45692,execs:26137,op:havoc,rep:3
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_140835/default/crashes/id:000004,sig:06,src:000005,time:229499,execs:130651,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+=== results/afl_20261211_143906/default ===
+results/afl_20261211_143906/default/crashes/id:000000,sig:11,src:000000,time:296,execs:188,op:havoc,rep:4
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_143906/default/crashes/id:000001,sig:11,src:000000,time:965,execs:612,op:havoc,rep:14
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_143906/default/crashes/id:000002,sig:06,src:000013,time:70299,execs:42389,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+=== results/afl_20261211_151016/default ===
+results/afl_20261211_151016/default/crashes/id:000000,sig:11,src:000001,time:247,execs:229,op:havoc,rep:3
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_151016/default/crashes/id:000001,sig:11,src:000001,time:1117,execs:776,op:havoc,rep:5
+SUMMARY: AddressSanitizer: SEGV (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0x44570) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcmp
+results/afl_20261211_151016/default/crashes/id:000002,sig:06,src:000001,time:7070,execs:4178,op:havoc,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_151016/default/crashes/id:000003,sig:06,src:000005,time:64199,execs:38189,op:havoc,rep:2
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
+results/afl_20261211_151016/default/crashes/id:000004,sig:06,src:000003+000032,time:113331,execs:67558,op:splice,rep:1
+SUMMARY: AddressSanitizer: stack-buffer-overflow (/home/fuzzing/sis-fuzzing/parser/parser_cli_afl+0xb2463) (BuildId: dfb88c09fae94748270c96e2a43f9dd8f69a592d) in strcpy
