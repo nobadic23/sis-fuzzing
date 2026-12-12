@@ -1,0 +1,10 @@
+technique,run,machine,duration_s,executions,time_first_error_s,flaw1_found,flaw2_found,line_coverage_pct
+good,1,ubuntu-fuzzing,1800,1309277,0.309,1,1,97.89
+poor,1,ubuntu-fuzzing,1800,2044543,0.334,1,1,94.74
+good_dict,1,ubuntu-fuzzing,1800,2202858,0.368,1,1,97.89
+good,2,ubuntu-fuzzing,1800,1093428,5.040,1,1,97.89
+poor,2,ubuntu-fuzzing,1800,1047346,0.543,1,1,94.74
+good_dict,2,ubuntu-fuzzing,1800,986288,3.078,1,1,97.89
+good,3,ubuntu-fuzzing,1800,979502,0.447,1,1,97.89
+poor,3,ubuntu-fuzzing,1800,1049508,0.296,1,1,94.74
+good_dict,3,ubuntu-fuzzing,1800,698138,0.247,1,1,97.89
